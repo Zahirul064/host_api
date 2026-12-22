@@ -2766,18 +2766,6 @@
     "window": "channel:@annafee_official",
     "added_at": "2026-11-17T02:08:41Z"
   },
-  "5R0Hq4trzAI": {
-    "itemType": "Quran_Recitation",
-    "surah": 40,
-    "published_at": "2026-08-14T15:15:17Z",
-    "channel": "القارىء إسلام صبحي Islam Sobhi",
-    "channel_id": "UCzU3jMTL1mFb3Ql9g-pRn9A",
-    "url": "https://www.youtube.com/watch?v=5R0Hq4trzAI",
-    "view_count": 163895,
-    "source": "auto-surah",
-    "window": "180d",
-    "added_at": "2026-10-30T09:51:35Z"
-  },
   "5R2HJ-4O47A": {
     "published_at": "2026-12-10T15:55:51Z",
     "channel": "Denikotha",
@@ -19998,6 +19986,18 @@
     "view_count": 9624,
     "itemType": "Sadikur_Rahman_Azhari",
     "added_at": "2026-11-03T06:58:17Z"
+  },
+  "ew_FppthX7Q": {
+    "itemType": "Quran_Recitation",
+    "surah": 40,
+    "published_at": "2026-12-22T12:00:27Z",
+    "channel": "An Nafee",
+    "channel_id": "UCeoXPyf7C5FVlMYAn6y1wOQ",
+    "url": "https://www.youtube.com/watch?v=ew_FppthX7Q",
+    "view_count": 1326,
+    "source": "auto-surah",
+    "window": "channel:@annafee_official",
+    "added_at": "2026-12-22T15:54:44Z"
   },
   "ewbAMjRPGQ8": {
     "published_at": "2026-12-06T12:30:30Z",
