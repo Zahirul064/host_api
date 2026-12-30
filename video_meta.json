@@ -9785,18 +9785,6 @@
     "itemType": "Mamunul_Haque",
     "added_at": "2026-11-28T08:01:52Z"
   },
-  "HAbv5KICkYQ": {
-    "itemType": "Quran_Recitation",
-    "surah": 70,
-    "published_at": "2026-06-22T15:30:06Z",
-    "channel": "قناة داوود للأطفال - Dawood Kids TV",
-    "channel_id": "UClzEuix0DYhYTAgb1_kONpQ",
-    "url": "https://www.youtube.com/watch?v=HAbv5KICkYQ",
-    "view_count": 123467,
-    "source": "auto-surah",
-    "window": "180d",
-    "added_at": "2026-10-30T15:04:07Z"
-  },
   "HAlo3xxcDlI": {
     "published_at": "2026-09-30T06:52:03Z",
     "channel": "Muslim Tv Rangpur",
@@ -32862,6 +32850,18 @@
     "view_count": 1252642,
     "itemType": "Tariq_Jameel",
     "added_at": "2026-11-04T06:40:03Z"
+  },
+  "vLEHpZirrCY": {
+    "itemType": "Quran_Recitation",
+    "surah": 70,
+    "published_at": "2026-12-30T11:46:54Z",
+    "channel": "An Nafee",
+    "channel_id": "UCeoXPyf7C5FVlMYAn6y1wOQ",
+    "url": "https://www.youtube.com/watch?v=vLEHpZirrCY",
+    "view_count": 1349,
+    "source": "auto-surah",
+    "window": "channel:@annafee_official",
+    "added_at": "2026-12-30T16:09:28Z"
   },
   "vL_pSIwWyRg": {
     "published_at": "2026-12-28T15:00:37Z",
